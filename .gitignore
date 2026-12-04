@@ -1,0 +1,11 @@
+# Datos pesados: se regeneran con python main.py
+data/raw/*
+!data/raw/.gitkeep
+data/bronze/
+data/silver/
+data/gold/*
+!data/gold/reportes/
+
+*.tmp
+__pycache__/
+.venv/
