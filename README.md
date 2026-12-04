@@ -1,7 +1,7 @@
 # Pipeline Ecobici: bronze, silver y gold
 
 Trabajo práctico de Ciencia de Datos (Ingeniería en Sistemas de Información, UTN Villa María).
-Alumno: Mateo Agustin Martinez, legajo 14195.
+Alumno: Mateo Agustin Martinez.
 
 Es un pipeline en Python y pandas que toma los archivos de viajes y usuarios de Ecobici de 2016, 2019 y 2024, tal como los publica el portal de datos abiertos de la Ciudad, y los lleva por una arquitectura medallion hasta un modelo estrella y cinco reportes en CSV.
 
